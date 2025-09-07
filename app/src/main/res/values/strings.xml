@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ToDoList</string>
+    <string name="title_todo">To Do</string>
+    <string name="title_finished">Finished</string>
+</resources>
