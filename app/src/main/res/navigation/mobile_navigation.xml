@@ -19,7 +19,7 @@
 
     <fragment
         android:id="@+id/navigation_AddTask"
-        android:name = "com.alessfd.todolist.ui.Add_Task.AddTask"
+        android:name = "com.alessfd.todolist.ui.Add_Task.AddTaskFragment"
         android:label="add task"
         tools:layout="@layout/fragment_add_task" />
 

@@ -1,6 +1,7 @@
 package com.alessfd.todolist.ui.todo
 
 import android.os.Bundle
+import android.util.Log
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
@@ -31,6 +32,15 @@ class TodoFragment : Fragment() {
         val textView: TextView = binding.textDashboard
         todoViewModel.text.observe(viewLifecycleOwner) {
             textView.text = it
+        }
+
+        // ambil data dari arguments
+        val task = arguments?.getString("TASK_KEY")
+
+        task?.let {
+            binding.textDashboard.text = "Task baru: $it"
+            // nanti bisa disimpan ke list atau RecyclerView
+            Log.d("hahah","data diterima")
         }
         return root
     }
