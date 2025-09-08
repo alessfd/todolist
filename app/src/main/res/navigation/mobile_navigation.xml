@@ -9,13 +9,23 @@
         android:id="@+id/navigation_todo"
         android:name="com.alessfd.todolist.ui.todo.TodoFragment"
         android:label="@string/title_todo"
-        tools:layout="@layout/fragment_todo" />
+        tools:layout="@layout/fragment_todo"/>
+
+        <action
+            android:id="@+id/action_todoFragment_to_finishedFragment"
+            app:destination="@id/navigation_finished" />
 
     <fragment
         android:id="@+id/navigation_finished"
         android:name="com.alessfd.todolist.ui.finished.FinishedFragment"
         android:label="@string/title_finished"
         tools:layout="@layout/fragment_finished" />
+
+    <fragment
+        android:id="@+id/navigation_AddTask"
+        android:name = "com.alessfd.todolist.ui.Add_Task.AddTaskFragment"
+        android:label="add task"
+        tools:layout="@layout/fragment_add_task" />
 
 
 
